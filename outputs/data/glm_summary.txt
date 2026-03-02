@@ -1,0 +1,27 @@
+
+Call:
+glm(formula = seal_count ~ season + year, family = "poisson", 
+    data = sightings)
+
+Deviance Residuals: 
+    Min       1Q   Median       3Q      Max  
+-2.4653  -0.8345  -0.0213   0.5422   3.8788  
+
+Coefficients:
+               Estimate Std. Error z value Pr(>|z|)    
+(Intercept)   0.5507546  6.1669982   0.089    0.929    
+seasonSpring  0.0085422  0.0132558   0.644    0.519    
+seasonSummer  0.6886166  0.0115114  59.820   <2e-16 ***
+seasonWinter -0.3689278  0.0148679 -24.814   <2e-16 ***
+year          0.0002728  0.0030500   0.089    0.929    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for poisson family taken to be 1)
+
+    Null deviance: 24285  on 14999  degrees of freedom
+Residual deviance: 15731  on 14995  degrees of freedom
+AIC: 58484
+
+Number of Fisher Scoring iterations: 5
+

@@ -1,0 +1,39 @@
+
+Call:
+glm(formula = seal_count ~ season * grid + year, family = "poisson", 
+    data = sightings)
+
+Deviance Residuals: 
+    Min       1Q   Median       3Q      Max  
+-2.4891  -0.8101  -0.0327   0.5514   3.8954  
+
+Coefficients:
+                     Estimate Std. Error z value Pr(>|z|)    
+(Intercept)         0.4773183  6.1689470   0.077   0.9383    
+seasonSpring        0.0175719  0.0226015   0.777   0.4369    
+seasonSummer        0.7189332  0.0195504  36.773   <2e-16 ***
+seasonWinter       -0.3636159  0.0251451 -14.461   <2e-16 ***
+gridB               0.0354480  0.0234795   1.510   0.1311    
+gridC               0.0111689  0.0263752   0.423   0.6720    
+gridD               0.0227272  0.0292638   0.777   0.4374    
+year                0.0003011  0.0030509   0.099   0.9214    
+seasonSpring:gridB -0.0308108  0.0328925  -0.937   0.3489    
+seasonSummer:gridB -0.0578687  0.0286776  -2.018   0.0436 *  
+seasonWinter:gridB -0.0215677  0.0370476  -0.582   0.5605    
+seasonSpring:gridC -0.0021676  0.0374441  -0.058   0.9538    
+seasonSummer:gridC -0.0347223  0.0321856  -1.079   0.2807    
+seasonWinter:gridC  0.0280055  0.0413327   0.678   0.4980    
+seasonSpring:gridD  0.0036970  0.0409310   0.090   0.9280    
+seasonSummer:gridD -0.0394778  0.0356159  -1.108   0.2677    
+seasonWinter:gridD -0.0309173  0.0463005  -0.668   0.5043    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for poisson family taken to be 1)
+
+    Null deviance: 24285  on 14999  degrees of freedom
+Residual deviance: 15723  on 14983  degrees of freedom
+AIC: 58500
+
+Number of Fisher Scoring iterations: 5
+
