@@ -1,43 +1,50 @@
-Harbor Seal Abundance & Spatial Use Analysis (Simulated Dataset)
+Harbor Seal Abundance & Spatial Use Analysis
+
+(Simulated Ecological Dataset – 2020–2024)
+
 Project Overview
 
-This repository contains a reproducible ecological analysis pipeline modeled after a four-year harbor seal monitoring study conducted in Burrows Pass, Washington (2020–2024).
+This repository contains a fully reproducible ecological analysis pipeline modeled after a four-year harbor seal monitoring study conducted in Burrows Pass, Washington.
 
-To protect partner data confidentiality, a simulated dataset was generated that reflects the structure, sampling intensity, and spatial characteristics of the original project (14,791 total sightings).
+To maintain data confidentiality, a simulated dataset was generated that mirrors the structure, scale, and spatial distribution of the original study (14,791 sightings).
 
-The goal of this repository is to demonstrate:
+This repository demonstrates:
 
-Reproducible data simulation
+Reproducible data simulation workflows
 
-Spatial density visualization
+Spatial density visualization (kernel heatmaps)
 
-Seasonal abundance analysis
+Seasonal abundance comparisons
 
-Generalized linear modeling (GLM)
+Generalized Linear Modeling (GLM)
 
-Interaction modeling
+Interaction modeling (season × grid)
 
 Overdispersion assessment
 
 Structured output generation for reporting
 
-This project is structured to reflect best practices in fisheries and marine ecology data workflows.
+Git-based version control and reproducible project structure
+
+This project is organized to reflect professional fisheries and marine ecology data workflows.
 
 Study Design (Simulated)
 
-Time frame: January 2020 – December 2024
+Time Frame: January 2020 – December 2024
 
-Total sightings: 14,791
+Total Sightings: 14,791
 
-Each sighting recorded as an individual spatial point
+Spatial Structure: Four grid regions (A–D)
 
-Study area divided into four spatial grid regions (A–D)
+Seasonal Classification: Winter, Spring, Summer, Fall
 
-Seasonal classification: Winter, Spring, Summer, Fall
+Response Variable: Seal count per sighting
 
-Response variable: Seal count per sighting
+Data Type: Poisson-distributed count data
 
-Coordinates simulated within Burrows Pass spatial bounds
+Spatial Extent: Simulated coordinates within Burrows Pass
+
+Each sighting is represented as an individual spatial observation.
 
 Repository Structure
 project/
@@ -62,62 +69,59 @@ project/
 │       └── dispersion_check.csv
 │
 └── README.md
-
 Methods
 Data Simulation
 
-The dataset was programmatically generated to reflect:
+The simulated dataset was programmatically generated to reflect:
 
 Realistic seasonal abundance shifts
 
-Interannual variation
+Interannual variability
 
-Spatial clustering patterns
+Spatial clustering across grid regions
 
-Poisson-distributed count data
+Count-based ecological data structure
 
-All simulation steps are reproducible using:
+To reproduce:
 
 source("scripts/01_data_simulation.R")
-
 Statistical Analysis
 
-Analysis includes:
+The analytical workflow includes:
 
 Seasonal summary statistics
 
-Spatial density heatmap (2D kernel density)
+Spatial kernel density heatmap
 
 Poisson GLM:
-
 seal_count ~ season + year
 
 Interaction GLM:
-
 seal_count ~ season * grid + year
 
-Overdispersion check to evaluate model fit assumptions
+Overdispersion check
 
-All analysis can be reproduced using:
+To reproduce:
 
 source("scripts/02_analysis.R")
-Key Outputs
-
-Seasonal abundance visualization
-
-Spatial density heatmap
-
-GLM parameter estimates
-
-Interaction model comparison
-
-Dispersion statistic
 
 All outputs are automatically saved to the outputs/ directory.
 
+Key Findings (Simulated Data)
+
+Significant seasonal differences in seal counts
+
+Highest modeled abundance observed during summer
+
+Small but statistically significant positive interannual trend
+
+Spatial clustering patterns evident across grid regions
+
+Slight overdispersion detected (dispersion statistic ≈ 1.13), though within acceptable range for Poisson assumptions
+
 Software & Packages
 
-R (version ≥ 4.0)
+R (≥ 4.0)
 
 dplyr
 
@@ -131,7 +135,7 @@ readr
 
 Applications
 
-This project demonstrates skills relevant to:
+This project demonstrates skills applicable to:
 
 Marine mammal spatial ecology
 
@@ -147,6 +151,5 @@ Reproducible research practices
 
 Author
 
-Beckham Ringate
-M.P.S. Marine Biology
-Special interests: Marine mammal ecology, spatial analysis, quantitative fisheries science
+Beckham Ringate, M.P.S. – Marine Biology
+Interests: Marine mammal ecology, spatial analysis, quantitative fisheries science
